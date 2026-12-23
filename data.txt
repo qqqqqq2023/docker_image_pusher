@@ -712,3 +712,17 @@ docker rmi crpi-m03vbpitsoz3o2xx.cn-guangzhou.personal.cr.aliyuncs.com/q_docker_
  
 ==========
  
+==============================================================================
+DATE:
+2026-12-23 12:03:16
+==========
+IMAGE:
+--platform linux/arm64 python:3.12.16-slim-bookworm
+==========
+SCRIPT:
+docker pull crpi-m03vbpitsoz3o2xx.cn-guangzhou.personal.cr.aliyuncs.com/q_docker_images/linux_arm64_python:3.12.16-slim-bookworm
+docker tag crpi-m03vbpitsoz3o2xx.cn-guangzhou.personal.cr.aliyuncs.com/q_docker_images/linux_arm64_python:3.12.16-slim-bookworm linux_arm64_python:3.12.16-slim-bookworm
+docker rmi crpi-m03vbpitsoz3o2xx.cn-guangzhou.personal.cr.aliyuncs.com/q_docker_images/linux_arm64_python:3.12.16-slim-bookworm
+ 
+==========
+ 
