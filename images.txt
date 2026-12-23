@@ -1,2 +1,2 @@
-# 2026-12-23 python:3.12.16-slim-bookworm:latest-arm64
-python:3.12.16-slim-bookworm:latest-arm64
+# 2026-12-23 --platform linux/arm64 python:3.12.16-slim-bookworm
+--platform linux/arm64 python:3.12.16-slim-bookworm
